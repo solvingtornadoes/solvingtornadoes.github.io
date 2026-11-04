@@ -69,7 +69,8 @@ Turning theoretical physics into a high-ROI industry for hurricane mitigation an
 ### **Connect & Collaborate**
 I am frequently found at **Hacker Dojo** in Mountain View, working on the next phase of SAM (Structural Atmospheric Mitigation) technology and Jabrium's core logic.
 
-* **Inquiries:** [jimmcginn9@gmail.com](mailto:jimmcginn9@gmail.com) | [Solvingtornadoes@gmail.com](mailto:Solvingtornadoes@gmail.com)
+* **Inquiries:** [jimmcginn9@gmail.com](mailto:jimmcginn9@gmail.com)
+* [Solvingtornadoes@gmail.com](mailto:Solvingtornadoes@gmail.com)
 * **Location:** Hacker Dojo, Mountain View, CA
 * **Projects:** [GitHub - Solving Tornadoes](https://github.com/SolvingTornadoes)
 * **Media:** [YouTube - Solving Tornadoes: Physics of Storms and Flow](https://www.youtube.com/@SolvingTornadoes)
