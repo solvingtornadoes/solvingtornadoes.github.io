@@ -93,10 +93,7 @@ Turning theoretical physics into a high-ROI industry for hurricane mitigation an
 
 ## **About the Author & Project**
 
-**James McGinn** is the founder of **Solving Tornadoes** and the architect of the **Structural Vortex Paradigm**. Based in Mountain View, California, James is currently developing **Jabrium**, an AI-driven platform.
-
-### **Connect & Collaborate**
-I am frequently found at **Hacker Dojo** in Mountain View, working on the next phase of SAM (Structural Atmospheric Mitigation) technology and Jabrium's core logic.
+**James McGinn** is the founder of **Solving Tornadoes** and the architect of the **Structural Vortex Paradigm**. Based in Sunnyvale, California, James is currently developing **Jabrium**, an AI-driven platform.
 
 * **Inquiries:**
 * [jimmcginn9@gmail.com](mailto:jimmcginn9@gmail.com)
