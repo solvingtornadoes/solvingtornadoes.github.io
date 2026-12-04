@@ -59,52 +59,35 @@ Turning theoretical physics into a high-ROI industry for hurricane mitigation an
 * **[The PR Crisis Kit: Managing the Paradigm Shift](/public-relations-crisis-kit/)** *Communicating the "Missing Round Peg" to the general public and the media.*
 
 
-## Published Preprints & Research Papers
+## **Published Preprints & Papers (Zenodo Archive)**
 
-### 1. The Epistemological Capture of Atmospheric Science: How Meteorological Dogma Institutionalized Pseudoscientific Models of Water and Obscured Vortex Structure
-**Author:** James McGinn  
-**Published:** December 4, 2026  
-**Repository / DOI:** [https://doi.org/10.5281/zenodo.24811634](https://doi.org/10.5281/zenodo.24811634)
+### **1. Structural-Pneumatic Dynamics of the Atmosphere: H₂O Polymerization, Vortex Conduits, and Atmospheric Leverage**
+* **Published:** December 4, 2026 | **DOI:** [10.5281/zenodo.24812464](https://doi.org/10.5281/zenodo.24812464)
+* Presents a unified mechanistic bridge between molecular water physics and macroscopic storm dynamics. Demonstrates how sonic dry-air impacts along the tropopause-stratosphere shear boundary spin and elongate H₂O nanodroplets into polarized polymers that form room-temperature plasma vortex conduits—delivering low pressure to storm locations, sustaining west-to-east jet stream momentum, governing hurricane leverage and landfall collapse, and accounting for empirical barometric intercepts from the Manchester, SD (100 mb) and Tulia, TX (194 mb) tornadoes.
 
-This paper examines how modern meteorology institutionalized an empirically unverified, static model of $\text{H}_2\text{O}$ inherited from early 20th-century structural chemistry to sustain thermal convection theory. By failing to recognize electric field vector cancellation, orthodox atmospheric science incorrectly assumes that clear ambient air below the boiling point contains true monomolecular $\text{H}_2\text{O}$ gas rather than a transparent colloidal suspension of liquid nanodroplets. Consequently, the discipline overlooks how sonic dry-air shear elongates these droplets into $\text{H}_2\text{O}$ polymers that form room-temperature plasma vortex conduits, explaining extreme tornadic pressure drops and hurricane architecture. The manuscript provides a historical and mathematical audit of convective dogma and analyzes the sociological mechanisms used to enforce this institutional belief system.
+### **2. The Epistemological Capture of Atmospheric Science: How Meteorological Dogma Institutionalized Pseudoscientific Models of Water and Obscured Vortex Structure**
+* **Published:** December 4, 2026 | **DOI:** [10.5281/zenodo.24811634](https://doi.org/10.5281/zenodo.24811634)
+* Examines how modern meteorology institutionalized an empirically unverified static model of H₂O inherited from early 20th-century structural chemistry to sustain thermal convection theory. Audits the mathematical and historical errors behind assuming clear ambient air contains monomolecular H₂O gas rather than liquid nanodroplets, and analyzes the institutional mechanisms that obscure structural-pneumatic vortex architecture.
 
----
+### **3. The Neutralization of H₂O Polarity: Resolving the Anomalies of Water by Correcting Pauling's Blunder**
+* **Published:** November 11, 2026 | **DOI:** [10.5281/zenodo.24125486](https://doi.org/10.5281/zenodo.24125486)
+* Argues that Linus Pauling's emphasis on electronegativity obscured how hydrogen bonding weakens the very polarity that draws water molecules together. Demonstrates how each hydrogen bond neutralizes one quarter of a participating H₂O molecule's polarity (reaching complete neutralization when all four tetrahedral sites are occupied), unifying water's low viscosity, high boiling point, surface tension, expansion on freezing, and high heat capacity.
 
-### 2. Structural-Pneumatic Dynamics of the Atmosphere: $\text{H}_2\text{O}$ Polymerization, Vortex Conduits, and Atmospheric Leverage
-**Author:** James McGinn  
-**Published:** December 4, 2026  
-**Repository / DOI:** [https://doi.org/10.5281/zenodo.24812464](https://doi.org/10.5281/zenodo.24812464)
+### **4. Paradigm Conflict in Water Physics: When Measurement Methods Embed Theoretical Assumptions**
+* **Published:** July 23, 2025 | **DOI:** [10.5281/zenodo.16355047](https://doi.org/10.5281/zenodo.16355047)
+* Analyzes the epistemological clash between the proximity-switch model of progressive polarity cancellation and orthodox fixed-dipole assumptions. Shows how conventional dielectric and spectroscopic measurement frameworks embed the theoretical assumptions they claim to test, and outlines five structural reforms for paradigm-neutral scientific evaluation.
 
-This manuscript presents a unified, mechanistic model of severe atmospheric vortices driven by pneumatic pressure differentials rather than thermal buoyancy. When dry upper-tropospheric air driven by Earth's 1,000 mph diurnal high-pressure wavefront and jet stream shear slopes impacts moist boundary layers at sonic speeds, tangential collisions spin and elongate suspended $\text{H}_2\text{O}$ nanodroplets into linear polymers. Disrupting tetrahedral electric field vector cancellation produces a cohesive, room-temperature structural plasma ("surface tension on steroids") that focuses ambient Coriolis spin into tubular vortex conduits. Acting as the structural plumbing of the atmosphere, these conduits channel low pressure from upper-tropospheric jet stream reservoirs down to the surface, accounting for extreme empirical barometric intercepts—including Manchester, SD (100 mb) and Tulia, TX (194 mb)—as well as tornadic ground-contact leverage and hurricane landfall collapse.
+### **5. When Science Misattributes Cause: How a Common Conceptual Error Kept Water Science and Meteorology in the Dark for Decades**
+* **Published:** April 18, 2025 | **DOI:** [10.5281/zenodo.15243526](https://doi.org/10.5281/zenodo.15243526)
+* Examines how a foundational misunderstanding of causation stalled progress in both molecular water science and atmospheric physics for decades, tracing how misattributed molecular properties distorted subsequent storm models.
 
----
+### **6. Correcting Pauling's Blunder: Hydrogen Bonding as a Dynamic Switch Governing Water's Anomalies**
+* **Published:** April 18, 2025 | **DOI:** [10.5281/zenodo.15243442](https://doi.org/10.5281/zenodo.15243442)
+* Formulates molecular polarity through mutual vectorial interactions among atomic electrical fields rather than static electronegativity alone, establishing hydrogen bonding as a dynamic proximity switch whose partial field cancellation and restoration account for more than 70 persistent anomalies in water's behavior.
 
-### 3. The Neutralization of $\text{H}_2\text{O}$ Polarity: Resolving the Anomalies of Water by Correcting Pauling's Blunder
-**Author:** James McGinn  
-**Published:** November 11, 2026  
-**Repository / DOI:** [https://doi.org/10.5281/zenodo.24125486](https://doi.org/10.5281/zenodo.24125486)
-
-This paper challenges Linus Pauling's static electronegativity framework by demonstrating that hydrogen bonding operates as a dynamic regulator of molecular polarity via electric field vector cancellation. As $\text{H}_2\text{O}$ molecules enter tetrahedral coordination and neighboring hydrogen nuclei approach covalent-equivalent distances, the net polarity of participating molecules drops in discrete 25% increments toward neutrality. Restoring dynamic polarity variability resolves water's anomalous bulk behaviors—including superchilled liquid states, molecular occlusions, the $4^\circ\text{C}$ density maximum, freezing cascades, and shear-induced surface tension—without relying on unverified static ice-lattice assumptions.
-
----
-
-### 4. Correcting Pauling's Blunder: Hydrogen Bonding as a Dynamic Switch Governing Water's Anomalies
-**Author:** James McGinn  
-**Published:** April 18, 2025  
-**Repository / DOI:** [https://doi.org/10.5281/zenodo.15243442](https://doi.org/10.5281/zenodo.15243442)
-
-This foundational paper critiques the conventional chemical assumption that every $\text{H}_2\text{O}$ molecule retains an immutable dipole moment regardless of intermolecular bonding state. By modeling hydrogen bonding as a dynamic electrostatic switch driven by geometric alignment and vector cancellation, this work establishes the molecular basis for water's sharp phase transitions, viscosity shifts, and high-cohesion surface states under mechanical shear.
-
----
-
-### 5. When Science Misattributes Cause: How a Common Conceptual Error Kept Water Science and Meteorology in the Dark for Decades
-**Author:** James McGinn  
-**Published:** April 18, 2025  
-**Repository / DOI:** [https://doi.org/10.5281/zenodo.15243526](https://doi.org/10.5281/zenodo.15243526)
-
-This analysis examines how persistent conceptual misattribution—confusing secondary effects, thermal energy flows, and mathematical accounting conventions with primary physical mechanisms—stalled progress across both structural water chemistry and dynamic meteorology. By tracing how unverified assumptions about static molecular polarity and ambient gaseous moisture became entrenched orthodoxy, the paper outlines the methodological corrections required to ground atmospheric physics in direct mechanical causality.
-
-
+### **7. Hydrogen Bonding As The Mechanism That Neutralizes H₂O Polarity: A Unique Perspective On The Transition Between The Liquid And Solid States Of Water**
+* **Published:** December 27, 2015 | **DOI:** [10.5281/zenodo.37224](https://doi.org/10.5281/zenodo.37224)
+* Introduces the foundational framework showing how H₂O molecules collectively neutralize their own polarity through symmetric hydrogen bonding—explaining the low viscosity of liquid water—while asymmetric or broken surface bonds reactivate polarity to drive surface tension and the structural rigidity of ice.
 ---
 
 ## **About the Author & Project**
