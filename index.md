@@ -58,6 +58,8 @@ Turning theoretical physics into a high-ROI industry for hurricane mitigation an
 * **[Tactical Debate Map: How to Win the Convection Argument](/tactical-debate-map/)** *A field manual for defending the Structural Paradigm against institutional bias.*
 * **[The PR Crisis Kit: Managing the Paradigm Shift](/public-relations-crisis-kit/)** *Communicating the "Missing Round Peg" to the general public and the media.*
 
+---
+---
 
 ## **Published Preprints & Papers (Zenodo Archive)**
 
