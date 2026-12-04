@@ -101,7 +101,7 @@ I am frequently found at **Hacker Dojo** in Mountain View, working on the next p
 * **Inquiries:**
 * [jimmcginn9@gmail.com](mailto:jimmcginn9@gmail.com)
 * [Solvingtornadoes@gmail.com](mailto:Solvingtornadoes@gmail.com)
-* **Location:** Hacker Dojo, Mountain View, CA
+* **Location:** Satellite Coworking, Sunnyvale, CA
 * **Projects:** [GitHub - Solving Tornadoes](https://github.com/SolvingTornadoes)
 * **Media:** [YouTube - Solving Tornadoes: Physics of Storms and Flow](https://www.youtube.com/@SolvingTornadoes)
 
