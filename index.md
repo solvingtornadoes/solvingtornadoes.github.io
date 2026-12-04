@@ -88,6 +88,7 @@ Turning theoretical physics into a high-ROI industry for hurricane mitigation an
 ### **7. Hydrogen Bonding As The Mechanism That Neutralizes H₂O Polarity: A Unique Perspective On The Transition Between The Liquid And Solid States Of Water**
 * **Published:** December 27, 2015 | **DOI:** [10.5281/zenodo.37224](https://doi.org/10.5281/zenodo.37224)
 * Introduces the foundational framework showing how H₂O molecules collectively neutralize their own polarity through symmetric hydrogen bonding—explaining the low viscosity of liquid water—while asymmetric or broken surface bonds reactivate polarity to drive surface tension and the structural rigidity of ice.
+
 ---
 
 ## **About the Author & Project**
